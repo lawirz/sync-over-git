@@ -1,0 +1,8 @@
+/.agent-shell/
+
+
+# Added by cargo
+
+/target
+
+Cargo.lock
