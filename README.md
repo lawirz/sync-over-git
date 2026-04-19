@@ -55,8 +55,10 @@ Git is already established which gives us:
 - Well-known tools for resolving merge conflicts
 - Stable backend
 
-The project could have been written in bash as well, but I think Rust makes sense if you want to keep more complex configurations on the table.
+The project could have been written in bash as well, but I think Rust makes sense if you want to keep more complex configurations on the table. In it's current state, it's not much more than `git commit -am (<timestamp>); git push; git pull` with some error handling and additional output. I do consider it useful as is nonetheless.
 
 ## TODOs
+- Proper testing(only trivial testcases so far)
 - Document sane ways of using it(eg cron job)
 - enable fancier configuration
+- Add wait-time if last edit is very recent(would indicate, that changes are still going on)
